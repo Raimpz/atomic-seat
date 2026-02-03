@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atomicseat.domain.TicketStockTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-01-28T19:08:03" hostname="PRO-240.lan" time="0.01">
+  <properties/>
+  <testcase name="shouldDecreaseCapacity_WhenReservationIsSuccessful()" classname="com.atomicseat.domain.TicketStockTest" time="0.008"/>
+  <testcase name="shouldThrowException_WhenNotEnoughSeats()" classname="com.atomicseat.domain.TicketStockTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
